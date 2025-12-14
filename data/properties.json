@@ -1,0 +1,121 @@
+[
+    {
+        "id": 1,
+        "title": "2BHK Flat in Andheri West",
+        "type": "Flat",
+        "saleMode": "Resale",
+        "usage": "Residential",
+        "price": 16500000,
+        "area": 950,
+        "city": "Mumbai",
+        "locality": "Andheri West",
+        "lat": 19.1295,
+        "lng": 72.8346,
+        "images": [
+            "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "Well maintained 2BHK flat near metro station."
+    },
+    {
+        "id": 2,
+        "title": "Commercial Office Space – HSR Layout",
+        "type": "Office",
+        "saleMode": "Fresh",
+        "usage": "Commercial",
+        "price": 42000000,
+        "area": 2200,
+        "city": "Bangalore",
+        "locality": "HSR Layout",
+        "lat": 12.9121,
+        "lng": 77.6446,
+        "images": [
+            "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "Newly built commercial office space with parking."
+    },
+    {
+        "id": 3,
+        "title": "Open Land for Sale – Pune Ring Road",
+        "type": "Land",
+        "saleMode": "Fresh",
+        "usage": "Residential",
+        "price": 8000000,
+        "area": 5000,
+        "city": "Pune",
+        "locality": "Ring Road",
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "images": [
+            "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "Road-touch open land ideal for investment."
+    },
+    {
+        "id": 4,
+        "title": "Luxury Villa in Alibaug",
+        "type": "Villa",
+        "saleMode": "Fresh",
+        "usage": "Residential",
+        "price": 75000000,
+        "area": 3500,
+        "city": "Alibaug",
+        "locality": "Beach Road",
+        "lat": 18.6414,
+        "lng": 72.8722,
+        "images": [
+            "https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "Sea-view luxury villa with private pool."
+    },
+    {
+        "id": 5,
+        "title": "Retail Shop in Connaught Place",
+        "type": "Shop",
+        "saleMode": "Resale",
+        "usage": "Commercial",
+        "price": 120000000,
+        "area": 400,
+        "city": "New Delhi",
+        "locality": "Connaught Place",
+        "lat": 28.6304,
+        "lng": 77.2177,
+        "images": [
+            "https://images.unsplash.com/photo-1574169208507-84376144848b?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "Prime location retail shop with high footfall."
+    },
+    {
+        "id": 6,
+        "title": "Warehouse in Bhiwandi",
+        "type": "Warehouse",
+        "saleMode": "Resale",
+        "usage": "Commercial",
+        "price": 35000000,
+        "area": 10000,
+        "city": "Thane",
+        "locality": "Bhiwandi",
+        "lat": 19.2966,
+        "lng": 73.0631,
+        "images": [
+            "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "Large warehouse with good truck access."
+    },
+    {
+        "id": 7,
+        "title": "Plot in Shadnagar",
+        "type": "Plot",
+        "saleMode": "Fresh",
+        "usage": "Residential",
+        "price": 2500000,
+        "area": 1800,
+        "city": "Hyderabad",
+        "locality": "Shadnagar",
+        "lat": 17.0722,
+        "lng": 78.2097,
+        "images": [
+            "https://images.unsplash.com/photo-1629007629524-78dddfb9a528?q=80&w=600&auto=format&fit=crop"
+        ],
+        "description": "DTCP approved residential plot."
+    }
+]
